@@ -29,3 +29,17 @@ function PodcastCard({ podcast }) {
     </div>
   );
 }
+
+PodcastCard.propTypes = {
+  podcast: PropTypes.shape({
+    id: PropTypes.string.isRequired,
+    title: PropTypes.string.isRequired,
+    image: PropTypes.string.isRequired,
+    description: PropTypes.string,
+    seasons: PropTypes.number,
+    genres: PropTypes.arrayOf(PropTypes.string),
+    updated: PropTypes.string,
+  }).isRequired,
+};
+
+export default PodcastCard;
