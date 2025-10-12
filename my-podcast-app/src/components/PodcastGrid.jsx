@@ -42,3 +42,4 @@ function PodcastGrid() {
     </div>
   );
 }
+export default PodcastGrid;
