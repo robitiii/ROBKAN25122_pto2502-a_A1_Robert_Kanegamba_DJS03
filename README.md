@@ -7,22 +7,6 @@ This project demonstrates core React concepts including component reusability, d
 
 ---
 
-## 🎯 Core Objectives
-
-- **Fetch podcast data** from [`https://podcast-api.netlify.app/`](https://podcast-api.netlify.app/) on initial page load.  
-- **Display loading and error states** to ensure a smooth user experience.  
-- **Render a responsive grid** of podcast previews using modular, reusable React components.  
-- Each podcast card displays:
-  - 🎙️ Podcast image  
-  - 🏷️ Podcast title  
-  - 📀 Number of seasons  
-  - 🎧 Genre names  
-  - ⏰ Formatted last updated date (e.g., “2 days ago”)  
-- Maintain a **clean, responsive layout** across desktop, tablet, and mobile devices.  
-- Write **readable, well-documented code** with consistent formatting and JSDoc comments.
-
----
-
 ## ⚙️ Technical Requirements
 
 - **Framework:** React (Functional Components)
